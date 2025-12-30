@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="09_DatabaseProject/09_DatabaseProject.csproj" Id="095002eb-c7e4-496d-9a3d-48a163c6edd5" />
+  <Project Path="10_DatabaseCrud/10_DatabaseCrud.csproj" Id="357e3e2b-da7d-47d4-bb3b-ea7205717274" />
+  <Project Path="CSharpEgitim/CSharpEgitim.csproj" Id="f22d2de1-3c66-4d60-b367-bd47d4592127" />
+</Solution>
